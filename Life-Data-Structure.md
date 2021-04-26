@@ -22,3 +22,40 @@
 | created_on         | string | Last verified date time in iso 8601 format                                                                             |
 | verified_by        | string | Name of the verifier                                                                                                   |
 | last_verified_on   | string | Last verified date time in iso 8601 format                                                                             |
+
+
+## Sample output from the master database
+
+```
+[
+  {
+    "id": 1740,
+    "state_name": "Maharashtra",
+    "district_name": "Mumbai City",
+    "external_id": "15eeb94d-207f-48b3-bcfd-656781ad3fe5",
+    "created_date": "2021-04-27T03:04:45.269036+05:30",
+    "modified_date": "2021-04-27T03:04:45.269052+05:30",
+    "deleted": false,
+    "data_id": 679,
+    "title": "Bhagi Laxmi Gases",
+    "category": "oxygen",
+    "resource_type": "",
+    "address": "NILESH BHAI, PARESH BHAI",
+    "phone_1": "9999999999",
+    "phone_2": "",
+    "email": "",
+    "quantity_available": "",
+    "price": "",
+    "source_link": "",
+    "comment": "Bogus Numbers",
+    "created_by": "",
+    "Verified_by": "",
+    "last_verified_on": "April 25, 2021 7:24 PM",
+    "downvotes": 0,
+    "upvotes": 0,
+    "created_job": 2,
+    "district": 376,
+    "state": 20
+  }
+]
+```
