@@ -24,6 +24,13 @@ https://www.loom.com/share/25d3607a99d748d6940ebc10b6acb23f
 | created_on         | string | Last verified date time in iso 8601 format                                                                             |
 | verified_by        | string | Name of the verifier                                                                                                   |
 | last_verified_on   | string | Last verified date time in iso 8601 format                                                                             |
+| verification_status| string | unavailable, available, unreachable, bogus, not verified, verified, 3rd_party_verified                                 |
+| city               | string | City of the resource                                                                                                   |
+| hospital_available_normal_beds| string | available normal beds - add only for hospitals                                                              |
+| hospital_available_oxygen_beds| string | available oxygen beds - add only for hospitals                                                              |
+| hospital_available_icu_beds| string | available icu beds - add only for hospitals                                                                    |
+| hospital_available_ventilator_beds| string | available ventilator beds - add only for hospitals                                                      |
+
 
 
 ## Sample output from the master database
