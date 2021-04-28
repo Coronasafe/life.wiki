@@ -1,6 +1,7 @@
+# How you can convert your data to our structure
+https://www.loom.com/share/25d3607a99d748d6940ebc10b6acb23f
+
 # Shape of Data Schema
-
-
 
 | id                 | string | An unique id for the entry in the base (It can we sl.no also)                                                          |
 |--------------------|--------|------------------------------------------------------------------------------------------------------------------------|
@@ -8,6 +9,7 @@
 | category           | choice | oxygen | medicine | hospital | ambulance | helpline | vaccine                                                          |
 | resource type      | choice | An Option from https://docs.google.com/spreadsheets/d/1I_V1K4pEoz1omlMaYC7tZScMYMlGAYBXzVpuvspws7E/edit#gid=1514280610 |
 | address            | string | Addres of the resource                                                                                                 |
+| pincode            | string | pincode of the resource                                                                                                |
 | description        | string | A text field that could be used to explain more                                                                        |
 | phone_1            | string | Primary contact number                                                                                                 |
 | phone_2            | string | Additional phone number                                                                                                |
