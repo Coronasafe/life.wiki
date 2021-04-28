@@ -1,0 +1,1 @@
+![Life](https://cdn.coronasafe.network/life.JPG)
