@@ -6,7 +6,7 @@ https://www.loom.com/share/25d3607a99d748d6940ebc10b6acb23f
 | id                 | string | An unique id for the entry in the base (It can we sl.no also)                                                          |
 |--------------------|--------|------------------------------------------------------------------------------------------------------------------------|
 | title              | string | Title of the entry                                                                                                     |
-| category           | choice | oxygen | medicine | hospital | ambulance | helpline | vaccine                                                          |
+| category           | choice | one of [oxygen,medicine,hospital,ambulance,helpline,vaccine]                                                           |
 | resource type      | choice | An Option from https://docs.google.com/spreadsheets/d/1I_V1K4pEoz1omlMaYC7tZScMYMlGAYBXzVpuvspws7E/edit#gid=1514280610 |
 | address            | string | Addres of the resource                                                                                                 |
 | pincode            | string | pincode of the resource                                                                                                |
