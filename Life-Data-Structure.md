@@ -7,7 +7,7 @@ https://www.loom.com/share/25d3607a99d748d6940ebc10b6acb23f
 |--------------------|--------|--------|------------------------------------------------------------------------------------------------------------------------|
 | id                 | string | Yes | An unique id for the entry in the base (It can we sl.no also)                                                          
 | title              | string | Yes | Title of the entry                                                                                                     |
-| category           | choice | Yes | one of [oxygen,medicine,hospital,ambulance,helpline,vaccine]                                                           |
+| category           | choice | Yes | one of [oxygen,medicine,hospital,ambulance,helpline,vaccine,food]                                                           |
 | resource type      | choice | No | An Option from https://docs.google.com/spreadsheets/d/1I_V1K4pEoz1omlMaYC7tZScMYMlGAYBXzVpuvspws7E/edit#gid=1514280610 |
 | address            | string | No | Address of the resource                                                                                                 |
 | pincode            | string | No | pincode of the resource                                                                                                |
