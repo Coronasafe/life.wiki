@@ -30,7 +30,10 @@ https://www.loom.com/share/25d3607a99d748d6940ebc10b6acb23f
 | hospital_available_normal_beds| string | No | available normal beds - add only for hospitals                                                              |
 | hospital_available_oxygen_beds| string | No | available oxygen beds - add only for hospitals                                                              |
 | hospital_available_icu_beds| string | No | available icu beds - add only for hospitals                                                                    |
-| hospital_available_ventilator_beds| string | No | available ventilator beds - add only for hospitals                                                      |
+| hospital_available_ventilator_beds| string | No | available ventilator beds - add only for hospitals                                                      
+| latitude| string | No | latitude of the resource     
+| longitude| string | No | longitude of the resource
+
 
 
 
@@ -69,7 +72,9 @@ https://www.loom.com/share/25d3607a99d748d6940ebc10b6acb23f
     "upvotes": 0,
     "created_job": 1,
     "district": 378,
-    "state": 22
+    "state": 22,
+    "latitude":"26.458649",
+    "longitude":"80.3041843"
   },
 ]
 ```
