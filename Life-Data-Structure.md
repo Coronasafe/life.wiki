@@ -8,15 +8,15 @@ https://www.loom.com/share/25d3607a99d748d6940ebc10b6acb23f
 | id                 | string | Yes | An unique id for the entry in the base (It can we sl.no also)                                                          
 | title              | string | Yes | Title of the entry                                                                                                     |
 | category           | choice | Yes | one of [oxygen,medicine,hospital,ambulance,helpline,vaccine,food]                                                           |
+| phone_1            | string | Yes | Primary contact number                                                                                                 |
+| district           | choice | Yes | An option from https://docs.google.com/spreadsheets/d/1I_V1K4pEoz1omlMaYC7tZScMYMlGAYBXzVpuvspws7E/edit#gid=717318514  |
+| state              | choice | Yes | An option from https://docs.google.com/spreadsheets/d/1I_V1K4pEoz1omlMaYC7tZScMYMlGAYBXzVpuvspws7E/edit#gid=559639268  |
 | resource type      | choice | No | An Option from https://docs.google.com/spreadsheets/d/1I_V1K4pEoz1omlMaYC7tZScMYMlGAYBXzVpuvspws7E/edit#gid=1514280610 |
 | address            | string | No | Address of the resource                                                                                                 |
 | pincode            | string | No | pincode of the resource                                                                                                |
 | description        | string | No | A text field that could be used to explain more                                                                        |
-| phone_1            | string | Yes | Primary contact number                                                                                                 |
 | phone_2            | string | No | Additional phone number                                                                                                |
 | email              | string | No | email for the resource                                                                                                 |
-| district           | choice | Yes | An option from https://docs.google.com/spreadsheets/d/1I_V1K4pEoz1omlMaYC7tZScMYMlGAYBXzVpuvspws7E/edit#gid=717318514  |
-| state              | choice | Yes | An option from https://docs.google.com/spreadsheets/d/1I_V1K4pEoz1omlMaYC7tZScMYMlGAYBXzVpuvspws7E/edit#gid=559639268  |
 | quantity_available | string | No | Quantity / Avilability status of the resource                                                                          |
 | price              | string | No | Cost for the resource                                                                                                  |
 | source_link        | string | No | Link to the source                                                                                                     |
